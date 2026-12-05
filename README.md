@@ -54,10 +54,12 @@ Minha vivência com sistemas reais me ajuda a enxergar além do código: entende
 ![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=161B22)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=161B22)
 ![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B&labelColor=161B22)
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=161B22)
 
 ### Backend, dados e ferramentas
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F&labelColor=161B22)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-0D1117?style=for-the-badge&logo=rubyonrails&logoColor=CC0000&labelColor=161B22)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=161B22)
 ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=161B22)
 ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=161B22)
@@ -65,6 +67,10 @@ Minha vivência com sistemas reais me ajuda a enxergar além do código: entende
 ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=161B22)
 ![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37&labelColor=161B22)
 ![Insomnia](https://img.shields.io/badge/Insomnia-0D1117?style=for-the-badge&logo=insomnia&logoColor=5849BE&labelColor=161B22)
+
+### APIs
+
+![GraphQL](https://img.shields.io/badge/GraphQL-APIs-0D1117?style=for-the-badge&logo=graphql&logoColor=E10098&labelColor=161B22)
 
 </div>
 
@@ -172,7 +178,7 @@ Laboratório visual retrô para estudo de **algoritmos de ordenação**, com ani
 
 ---
 
-## Linguagens que venho usando
+## Tecnologias que venho usando
 
 <div align="center">
 
@@ -181,6 +187,9 @@ Laboratório visual retrô para estudo de **algoritmos de ordenação**, com ani
 ![JavaScript](https://img.shields.io/badge/JavaScript-Web_e_Projetos_Visuais-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=161B22)
 ![PHP](https://img.shields.io/badge/PHP-Web_e_Backend-0D1117?style=for-the-badge&logo=php&logoColor=777BB4&labelColor=161B22)
 ![Flutter](https://img.shields.io/badge/Flutter-Mobile-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B&labelColor=161B22)
+![React](https://img.shields.io/badge/React-Frontend-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=161B22)
+![Ruby_on_Rails](https://img.shields.io/badge/Ruby_on_Rails-Backend-0D1117?style=for-the-badge&logo=rubyonrails&logoColor=CC0000&labelColor=161B22)
+![GraphQL](https://img.shields.io/badge/GraphQL-APIs-0D1117?style=for-the-badge&logo=graphql&logoColor=E10098&labelColor=161B22)
 
 </div>
 
