@@ -86,6 +86,36 @@ def desenhar(valores, meses, hoje):
             + "".join(partes) + "</svg>\n")
 
 
+def desenhar_celular(valores, meses, hoje):
+    """Versão para telas estreitas: total em cima, colunas embaixo."""
+    topo = escala(max(valores))
+    altura = lambda v: 236 - v / topo * 110
+    partes = []
+    for v in (0, topo // 2, topo):
+        partes.append(f'<path d="M46 {altura(v)}H306" stroke="#35505B"/>')
+        partes.append(texto(40, altura(v) + 4, v, 12, "#9DB4BD", 400, 'text-anchor="end"'))
+    pico = max(range(12), key=lambda i: valores[i])
+    for i, v in enumerate(valores):
+        x, y = 58 + i * 21.5, altura(v)
+        if v:
+            r = min(3, 236 - y)
+            partes.append(f'<path d="M{x - 6} 236V{y + r:.1f}q0 -{r:.1f} {r:.1f} -{r:.1f}h{12 - 2 * r:.1f}'
+                          f'q{r:.1f} 0 {r:.1f} {r:.1f}V236z" fill="#2DD4BF"/>')
+        if i % 2:  # um rótulo a cada dois meses, incluindo o atual
+            partes.append(texto(x, 255, MESES[meses[i][1]], 12, "#9DB4BD", 400, 'text-anchor="middle"'))
+        if i == pico and v:
+            partes.append(texto(x, f"{y - 7:.1f}", v, 13, "#F4FBFC", 700, 'text-anchor="middle"'))
+    data = f"{hoje.day} de {MESES_LONGOS[hoje.month - 1]} de {hoje.year}"
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 272" font-family="{FONTE}">'
+            '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06141B"/>'
+            '<stop offset="1" stop-color="#0D2B38"/></linearGradient></defs>'
+            '<rect width="320" height="272" rx="12" fill="url(#g)"/>'
+            + texto(20, 56, sum(valores), 42, "#F4FBFC", 700)
+            + texto(20, 78, "contribuições em 12 meses, por mês", 14, "#C5D2D8")
+            + texto(20, 97, f"até {data}", 12.5, "#9DB4BD")
+            + "".join(partes) + "</svg>\n")
+
+
 def main():
     hoje = datetime.now(BAHIA).date()
     meses = ultimos_meses(hoje)
@@ -94,6 +124,8 @@ def main():
                   date(meses[0][0], meses[0][1] + 1, 1), hoje)
     valores = [sum(n for d, n in dias.items() if d.startswith(f"{a}-{m + 1:02d}")) for a, m in meses]
     (RAIZ / "assets/contribuicoes.svg").write_text(desenhar(valores, meses, hoje), encoding="utf-8")
+    (RAIZ / "assets/contribuicoes-celular.svg").write_text(
+        desenhar_celular(valores, meses, hoje), encoding="utf-8")
 
     por_mes = "; ".join(f"{MESES[m]} {v}" for (_, m), v in zip(meses, valores))
     alt = f"{sum(valores)} contribuições em 12 meses. Por mês: {por_mes}."
