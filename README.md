@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Adriano Nunes, desenvolvedor fullstack em Salvador, Bahia. Da interface ao banco de dados, com foco em backend.">
+<picture><source media="(max-width: 600px)" srcset="assets/banner-celular.svg"><img src="assets/banner.svg" width="100%" alt="Adriano Nunes, desenvolvedor fullstack em Salvador, Bahia. Da interface ao banco de dados, com foco em backend."></picture>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/adriano-nunes-683a84119/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -13,19 +13,19 @@ Curso **Engenharia de Software** na UCSal e desenvolvo aplicações web completa
 
 ## <img src="assets/icone-stack.svg" width="24" height="24" alt=""> Tecnologias
 
-<img src="assets/tecnologias.svg" width="100%" alt="Backend: Java, Spring, PHP, Laravel, Ruby on Rails, GraphQL. Frontend e mobile: TypeScript, JavaScript, React, Next.js, Flutter, Tailwind CSS. Dados e ferramentas: PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions.">
+<picture><source media="(max-width: 600px)" srcset="assets/tecnologias-celular.svg"><img src="assets/tecnologias.svg" width="100%" alt="Backend: Java, Spring, PHP, Laravel, Ruby on Rails, GraphQL. Frontend e mobile: TypeScript, JavaScript, React, Next.js, Flutter, Tailwind CSS. Dados e ferramentas: PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions."></picture>
 
 ## <img src="assets/icone-pasta.svg" width="24" height="24" alt=""> Projetos
 
 <p align="center">
-<a href="https://github.com/adrianolcn/aed-studio"><img src="assets/aed-studio.svg" width="49%" alt="AED·Studio: algoritmos e estruturas de dados com trilhas, simuladores e exercícios. Java, Spring Boot, PostgreSQL."></a>
-<a href="https://github.com/adrianolcn/IntegraLab"><img src="assets/integralab.svg" width="49%" alt="IntegraLab: APIs HTTP na prática. Java, Spring Boot, React."></a>
-<a href="https://github.com/adrianolcn/aura"><img src="assets/aura.svg" width="49%" alt="AURA: clientes, agenda e contratos para maquiadoras e penteadistas. TypeScript, Next.js, Supabase."></a>
-<a href="https://github.com/adrianolcn/clara"><img src="assets/clara.svg" width="49%" alt="CLARA: contas públicas em linguagem cidadã, com dados simulados. PHP, Laravel, React."></a>
-<a href="https://github.com/adrianolcn/sortvis"><img src="assets/sortvis.svg" width="49%" alt="SORT//VIS: treze algoritmos de ordenação animados. JavaScript, Canvas, Playwright."></a>
-<a href="https://github.com/adrianolcn/chromatic"><img src="assets/chromatic.svg" width="49%" alt="CHROMATIC: paletas de cores com análise de contraste. HTML, CSS, JavaScript."></a>
+<a href="https://github.com/adrianolcn/aed-studio"><img src="assets/aed-studio.svg" width="412" alt="AED·Studio: algoritmos e estruturas de dados com trilhas, simuladores e exercícios. Java, Spring Boot, PostgreSQL."></a>
+<a href="https://github.com/adrianolcn/IntegraLab"><img src="assets/integralab.svg" width="412" alt="IntegraLab: APIs HTTP na prática. Java, Spring Boot, React."></a>
+<a href="https://github.com/adrianolcn/aura"><img src="assets/aura.svg" width="412" alt="AURA: clientes, agenda e contratos para maquiadoras e penteadistas. TypeScript, Next.js, Supabase."></a>
+<a href="https://github.com/adrianolcn/clara"><img src="assets/clara.svg" width="412" alt="CLARA: contas públicas em linguagem cidadã, com dados simulados. PHP, Laravel, React."></a>
+<a href="https://github.com/adrianolcn/sortvis"><img src="assets/sortvis.svg" width="412" alt="SORT//VIS: treze algoritmos de ordenação animados. JavaScript, Canvas, Playwright."></a>
+<a href="https://github.com/adrianolcn/chromatic"><img src="assets/chromatic.svg" width="412" alt="CHROMATIC: paletas de cores com análise de contraste. HTML, CSS, JavaScript."></a>
 </p>
 
 ## <img src="assets/icone-grafico.svg" width="24" height="24" alt=""> Atividade
 
-<img src="assets/contribuicoes.svg" width="100%" alt="793 contribuições em 12 meses. Por mês: jan 1; fev 0; mar 0; abr 46; mai 13; jun 4; jul 40; ago 14; set 48; out 58; nov 175; dez 394.">
+<picture><source media="(max-width: 600px)" srcset="assets/contribuicoes-celular.svg"><img src="assets/contribuicoes.svg" width="100%" alt="809 contribuições em 12 meses. Por mês: jan 1; fev 0; mar 0; abr 46; mai 13; jun 4; jul 40; ago 14; set 48; out 58; nov 175; dez 410."></picture>

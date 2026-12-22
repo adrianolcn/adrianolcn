@@ -24,7 +24,7 @@ jobs:
         run: python3 scripts/atualizar_grafico.py
       - name: Publicar
         run: |
-          git add README.md assets/contribuicoes.svg
+          git add README.md assets/contribuicoes.svg assets/contribuicoes-celular.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
