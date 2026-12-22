@@ -13,11 +13,7 @@ Curso **Engenharia de Software** na UCSal e desenvolvo aplicações web completa
 
 ## <img src="assets/icone-stack.svg" width="24" height="24" alt=""> Tecnologias
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java%2Cspring%2Cphp%2Claravel%2Crails%2Cgraphql%2Cpostgres%2Cmysql%2Csupabase" alt="Java, Spring, PHP, Laravel, Ruby on Rails, GraphQL, PostgreSQL, MySQL e Supabase">
-<br><br>
-<img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cflutter%2Ctailwind%2Cdocker%2Cgit%2Cgithubactions" alt="TypeScript, JavaScript, React, Next.js, Flutter, Tailwind CSS, Docker, Git e GitHub Actions">
-</p>
+<img src="assets/tecnologias.svg" width="100%" alt="Backend: Java, Spring, PHP, Laravel, Ruby on Rails, GraphQL. Frontend e mobile: TypeScript, JavaScript, React, Next.js, Flutter, Tailwind CSS. Dados e ferramentas: PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions.">
 
 ## <img src="assets/icone-pasta.svg" width="24" height="24" alt=""> Projetos
 
