@@ -1,24 +1,22 @@
-<img src="assets/quadro.svg" width="100%" alt="Quadro de investigação de Adriano Nunes, desenvolvedor fullstack em Salvador, BA. Uma linha vermelha liga as pistas de um bug até a causa raiz: fuso horário. Ferramentas: Java, TypeScript, PHP, React e Flutter.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/trace-escuro.svg"><img src="assets/trace-claro.svg" width="100%" alt="Adriano Nunes, desenvolvedor fullstack em Salvador, Bahia. Trace de uma requisição lenta de 1,84 segundo, em que 212 consultas repetidas ao banco consomem 1,74 segundo. Causa raiz: consulta N+1."></picture>
 
-Todo bug conta uma história. Eu gosto de seguir as pistas até a **causa raiz** antes de mexer no código, e de construir sistemas em que a próxima investigação seja mais curta.
+Desenvolvo aplicações web da interface ao banco de dados, com foco em backend. Curso Engenharia de Software na Universidade Católica do Salvador (UCSal).
 
-Estudo **Engenharia de Software** na UCSal e trabalho da interface ao banco de dados, com uma queda pelo backend.
+Trabalho com Java e Spring Boot, PHP e Laravel, Ruby on Rails, TypeScript, React e Flutter, sobre PostgreSQL e MySQL.
 
-## Casos em aberto
+## Projetos
 
 <p align="center">
-  <a href="https://github.com/adrianolcn/aed-studio"><img src="assets/caso-aed-studio.svg" width="49%" alt="AED·Studio: algoritmos e estruturas de dados com trilhas e simuladores. Java, Spring Boot, PostgreSQL."></a>
-  <a href="https://github.com/adrianolcn/sortvis"><img src="assets/caso-sortvis.svg" width="49%" alt="SORT//VIS: 13 algoritmos de ordenação comparados passo a passo. JavaScript, Canvas, Playwright."></a>
-  <a href="https://github.com/adrianolcn/IntegraLab"><img src="assets/caso-integralab.svg" width="49%" alt="IntegraLab: APIs, autenticação e debug praticados em um sandbox. Java, Spring Boot, React."></a>
-  <a href="https://github.com/adrianolcn/clara"><img src="assets/caso-clara.svg" width="49%" alt="CLARA: contas públicas em linguagem cidadã, com dados simulados. PHP, Laravel, React."></a>
-  <a href="https://github.com/adrianolcn/aura"><img src="assets/caso-aura.svg" width="49%" alt="AURA: clientes, agenda e contratos para maquiadoras e penteadistas. TypeScript, Next.js, Supabase."></a>
-  <a href="https://github.com/adrianolcn/chromatic"><img src="assets/caso-chromatic.svg" width="49%" alt="CHROMATIC: paletas com teste de contraste e exportação de tokens. HTML, CSS, JavaScript."></a>
+<a href="https://github.com/adrianolcn/aed-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aed-studio-escuro.svg"><img src="assets/aed-studio-claro.svg" width="49%" alt="AED·Studio: algoritmos e estruturas de dados com trilhas, exercícios e simuladores. Java, Spring Boot, PostgreSQL."></picture></a>
+<a href="https://github.com/adrianolcn/sortvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sortvis-escuro.svg"><img src="assets/sortvis-claro.svg" width="49%" alt="SORT//VIS: treze algoritmos de ordenação observados operação por operação. JavaScript, Canvas, Playwright."></picture></a>
+<a href="https://github.com/adrianolcn/IntegraLab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/integralab-escuro.svg"><img src="assets/integralab-claro.svg" width="49%" alt="IntegraLab: APIs HTTP na prática, com autenticação, códigos de status e depuração. Java, Spring Boot, React."></picture></a>
+<a href="https://github.com/adrianolcn/clara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/clara-escuro.svg"><img src="assets/clara-claro.svg" width="49%" alt="CLARA: gastos e contratos públicos em linguagem clara, com dados simulados. PHP, Laravel, React."></picture></a>
+<a href="https://github.com/adrianolcn/aura"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aura-escuro.svg"><img src="assets/aura-claro.svg" width="49%" alt="AURA: clientes, agenda e contratos para profissionais de maquiagem e penteado. TypeScript, Next.js, Supabase."></picture></a>
+<a href="https://github.com/adrianolcn/chromatic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chromatic-escuro.svg"><img src="assets/chromatic-claro.svg" width="49%" alt="CHROMATIC: paletas de cores com análise de contraste e exportação de tokens. HTML, CSS, JavaScript."></picture></a>
 </p>
 
-**Dois deles rodam no navegador:** [ver a ordenação acontecer no SORT//VIS](https://adrianolcn.github.io/sortvis/) ou [montar uma paleta no CHROMATIC](https://adrianolcn.github.io/chromatic/).
+Demonstrações: [SORT//VIS](https://adrianolcn.github.io/sortvis/) e [CHROMATIC](https://adrianolcn.github.io/chromatic/).
 
-## Tem uma pista?
+## Contato
 
-Me chame no [LinkedIn](https://www.linkedin.com/in/adriano-nunes-683a84119/) ou escreva para [adrianoconunes@gmail.com](mailto:adrianoconunes@gmail.com).
-
-<sub>Também no kit: Spring Boot, Laravel, Ruby on Rails, GraphQL, Next.js, PostgreSQL, MySQL e Docker.</sub>
+[LinkedIn](https://www.linkedin.com/in/adriano-nunes-683a84119/) · [adrianoconunes@gmail.com](mailto:adrianoconunes@gmail.com)
