@@ -32,4 +32,4 @@ Curso **Engenharia de Software** na UCSal e desenvolvo aplicações web completa
 
 ## <img src="assets/icone-grafico.svg" width="24" height="24" alt=""> Atividade
 
-<img src="assets/contribuicoes.svg" width="100%" alt="790 contribuições em 12 meses. Por mês: jan 1; fev 0; mar 0; abr 46; mai 13; jun 4; jul 40; ago 14; set 48; out 58; nov 175; dez 391.">
+<img src="assets/contribuicoes.svg" width="100%" alt="793 contribuições em 12 meses. Por mês: jan 1; fev 0; mar 0; abr 46; mai 13; jun 4; jul 40; ago 14; set 48; out 58; nov 175; dez 394.">
