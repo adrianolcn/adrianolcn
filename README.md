@@ -29,3 +29,7 @@ Curso **Engenharia de Software** na UCSal e desenvolvo aplicações web completa
 <a href="https://github.com/adrianolcn/sortvis"><img src="assets/sortvis.svg" width="49%" alt="SORT//VIS: treze algoritmos de ordenação animados. JavaScript, Canvas, Playwright."></a>
 <a href="https://github.com/adrianolcn/chromatic"><img src="assets/chromatic.svg" width="49%" alt="CHROMATIC: paletas de cores com análise de contraste. HTML, CSS, JavaScript."></a>
 </p>
+
+## <img src="assets/icone-grafico.svg" width="24" height="24" alt=""> Atividade
+
+<img src="assets/contribuicoes.svg" width="100%" alt="796 contribuições em 2026, até 22 de dezembro. Por mês: jan 1; fev 0; mar 0; abr 46; mai 13; jun 4; jul 43; ago 14; set 51; out 60; nov 176; dez 388.">
