@@ -1,41 +1,24 @@
-<img src="assets/header.svg" alt="Adriano Nunes, desenvolvedor fullstack em Salvador, BA. Java, TypeScript, PHP, React e Flutter." width="100%">
+<img src="assets/quadro.svg" width="100%" alt="Quadro de investigação de Adriano Nunes, desenvolvedor fullstack em Salvador, BA. Uma linha vermelha liga as pistas de um bug até a causa raiz: fuso horário. Ferramentas: Java, TypeScript, PHP, React e Flutter.">
 
-Construo aplicações web de ponta a ponta, com atenção especial ao backend. Gosto de entender a regra de negócio e de investigar um problema até a **causa raiz** antes de escrever a solução.
+Todo bug conta uma história. Eu gosto de seguir as pistas até a **causa raiz** antes de mexer no código, e de construir sistemas em que a próxima investigação seja mais curta.
 
-Curso **Engenharia de Software** na Universidade Católica do Salvador (UCSal). Muitos dos meus projetos nascem do que estou estudando e viram ferramentas para outras pessoas aprenderem também.
+Estudo **Engenharia de Software** na UCSal e trabalho da interface ao banco de dados, com uma queda pelo backend.
 
-[LinkedIn](https://www.linkedin.com/in/adriano-nunes-683a84119/) · [adrianoconunes@gmail.com](mailto:adrianoconunes@gmail.com)
+## Casos em aberto
 
-## Projetos
+<p align="center">
+  <a href="https://github.com/adrianolcn/aed-studio"><img src="assets/caso-aed-studio.svg" width="49%" alt="AED·Studio: algoritmos e estruturas de dados com trilhas e simuladores. Java, Spring Boot, PostgreSQL."></a>
+  <a href="https://github.com/adrianolcn/sortvis"><img src="assets/caso-sortvis.svg" width="49%" alt="SORT//VIS: 13 algoritmos de ordenação comparados passo a passo. JavaScript, Canvas, Playwright."></a>
+  <a href="https://github.com/adrianolcn/IntegraLab"><img src="assets/caso-integralab.svg" width="49%" alt="IntegraLab: APIs, autenticação e debug praticados em um sandbox. Java, Spring Boot, React."></a>
+  <a href="https://github.com/adrianolcn/clara"><img src="assets/caso-clara.svg" width="49%" alt="CLARA: contas públicas em linguagem cidadã, com dados simulados. PHP, Laravel, React."></a>
+  <a href="https://github.com/adrianolcn/aura"><img src="assets/caso-aura.svg" width="49%" alt="AURA: clientes, agenda e contratos para maquiadoras e penteadistas. TypeScript, Next.js, Supabase."></a>
+  <a href="https://github.com/adrianolcn/chromatic"><img src="assets/caso-chromatic.svg" width="49%" alt="CHROMATIC: paletas com teste de contraste e exportação de tokens. HTML, CSS, JavaScript."></a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/adrianolcn/aed-studio"><img src="assets/aed-studio.jpg" alt="Tela inicial do AED·Studio" width="100%"></a>
-      <h3><a href="https://github.com/adrianolcn/aed-studio">AED·Studio</a></h3>
-      <p>Plataforma para estudar algoritmos e estruturas de dados, com trilhas, simuladores e exercícios.</p>
-      <p><sub>Java · Spring Boot · PostgreSQL</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://adrianolcn.github.io/sortvis/"><img src="assets/sortvis.jpg" alt="Interface do SORT//VIS em português" width="100%"></a>
-      <h3><a href="https://github.com/adrianolcn/sortvis">SORT//VIS</a></h3>
-      <p>Laboratório visual com 13 algoritmos de ordenação, execução passo a passo e métricas. <a href="https://adrianolcn.github.io/sortvis/"><b>Abrir demo</b></a></p>
-      <p><sub>JavaScript · Canvas · Playwright</sub></p>
-    </td>
-  </tr>
-</table>
+**Dois deles rodam no navegador:** [ver a ordenação acontecer no SORT//VIS](https://adrianolcn.github.io/sortvis/) ou [montar uma paleta no CHROMATIC](https://adrianolcn.github.io/chromatic/).
 
-### Outros projetos
+## Tem uma pista?
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**IntegraLab**](https://github.com/adrianolcn/IntegraLab) | Aprendizado prático de APIs HTTP: sandbox, autenticação, status codes e debug de erros | Java, Spring Boot, React, TypeScript |
-| [**CLARA**](https://github.com/adrianolcn/clara) | Gastos e contratos públicos em linguagem cidadã (primeira fase, com dados simulados) | PHP, Laravel, React, TypeScript |
-| [**AURA**](https://github.com/adrianolcn/aura) | Gestão para maquiadoras e penteadistas: clientes, agenda, contratos e automações | TypeScript, Next.js, Expo, Supabase |
-| [**CHROMATIC**](https://github.com/adrianolcn/chromatic) | Gerador de paletas com análise de contraste e exportação de tokens. [Abrir demo](https://adrianolcn.github.io/chromatic/) | HTML, CSS, JavaScript |
+Me chame no [LinkedIn](https://www.linkedin.com/in/adriano-nunes-683a84119/) ou escreva para [adrianoconunes@gmail.com](mailto:adrianoconunes@gmail.com).
 
-## Tecnologias
-
-**Backend:** Java, Spring Boot, PHP, Laravel, Ruby on Rails, GraphQL<br>
-**Frontend e mobile:** TypeScript, JavaScript, React, Next.js, Flutter<br>
-**Dados e infraestrutura:** PostgreSQL, MySQL, Docker, GitHub Actions
+<sub>Também no kit: Spring Boot, Laravel, Ruby on Rails, GraphQL, Next.js, PostgreSQL, MySQL e Docker.</sub>
