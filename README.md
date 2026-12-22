@@ -1,43 +1,31 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/abertura-escuro.svg"><img src="assets/abertura-claro.svg" width="100%" alt="Adriano Nunes, Salvador, Bahia. Primeiro a causa. Depois o código."></picture>
+<img src="assets/banner.svg" width="100%" alt="Adriano Nunes, desenvolvedor fullstack em Salvador, Bahia. Da interface ao banco de dados, com foco em backend.">
 
-Sou desenvolvedor fullstack com foco em backend e curso Engenharia de Software na UCSal. Abaixo, seis projetos e uma decisão de cada um.
+<p align="center">
+<a href="https://www.linkedin.com/in/adriano-nunes-683a84119/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:adrianoconunes@gmail.com"><img src="https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://adrianolcn.github.io/sortvis/"><img src="https://img.shields.io/badge/SORT%2F%2FVIS_ao_vivo-15803D?style=for-the-badge&logo=javascript&logoColor=white" alt="SORT%2F%2FVIS ao vivo"></a>
+<a href="https://adrianolcn.github.io/chromatic/"><img src="https://img.shields.io/badge/CHROMATIC_ao_vivo-C2410C?style=for-the-badge&logo=css&logoColor=white" alt="CHROMATIC ao vivo"></a>
+</p>
 
-### Código de estranhos não roda solto
+## <img src="assets/icone-user.svg" width="24" height="24" alt=""> Sobre mim
 
-A plataforma compila e executa o que o aluno envia. Em modo Docker, cada execução tem limite de tempo, CPU, memória e processos.
+Curso **Engenharia de Software** na UCSal e desenvolvo aplicações web completas. Gosto de entender a regra de negócio e de chegar à **causa raiz** de um problema antes de escrever a solução.
 
-**[AED·Studio](https://github.com/adrianolcn/aed-studio)**, plataforma de algoritmos e estruturas de dados<br><sub>Java, Spring Boot, PostgreSQL</sub>
+## <img src="assets/icone-stack.svg" width="24" height="24" alt=""> Tecnologias
 
-### O isolamento entre contas fica no banco
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java%2Cspring%2Cphp%2Claravel%2Crails%2Cgraphql%2Cpostgres%2Cmysql%2Csupabase" alt="Java, Spring, PHP, Laravel, Ruby on Rails, GraphQL, PostgreSQL, MySQL e Supabase">
+<br><br>
+<img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cflutter%2Ctailwind%2Cdocker%2Cgit%2Cgithubactions" alt="TypeScript, JavaScript, React, Next.js, Flutter, Tailwind CSS, Docker, Git e GitHub Actions">
+</p>
 
-Políticas de acesso por linha e triggers no Postgres impedem que os dados de uma profissional se misturem aos de outra.
+## <img src="assets/icone-pasta.svg" width="24" height="24" alt=""> Projetos
 
-**[AURA](https://github.com/adrianolcn/aura)**, gestão para maquiadoras e penteadistas<br><sub>TypeScript, Next.js, Supabase</sub>
-
-### O sandbox de APIs não acessa a rede
-
-Quem está aprendendo monta requisições reais, mas as respostas são simuladas no servidor. Assim o endpoint pode ser público sem virar um proxy aberto.
-
-**[IntegraLab](https://github.com/adrianolcn/IntegraLab)**, prática de APIs HTTP<br><sub>Java, Spring Boot, React</sub>
-
-### Um alerta não é uma acusação
-
-Cada indicador de gasto público explica o que mostra e o que não prova. Os dados ainda são simulados.
-
-**[CLARA](https://github.com/adrianolcn/clara)**, transparência pública em linguagem cidadã<br><sub>PHP, Laravel, React</sub>
-
-### Um arquivo HTML basta
-
-Treze algoritmos de ordenação animados, em dois idiomas, sem framework e sem etapa de build.
-
-**[SORT//VIS](https://github.com/adrianolcn/sortvis)**, laboratório visual de ordenação · [abrir](https://adrianolcn.github.io/sortvis/)<br><sub>JavaScript, Canvas</sub>
-
-### Cor bonita também precisa ser legível
-
-O contraste é calculado junto com a paleta, com os limites de 4,5 para texto comum e 3 para texto grande.
-
-**[CHROMATIC](https://github.com/adrianolcn/chromatic)**, gerador de paletas · [abrir](https://adrianolcn.github.io/chromatic/)<br><sub>HTML, CSS, JavaScript</sub>
-
----
-
-[LinkedIn](https://www.linkedin.com/in/adriano-nunes-683a84119/) · [adrianoconunes@gmail.com](mailto:adrianoconunes@gmail.com)
+<p align="center">
+<a href="https://github.com/adrianolcn/aed-studio"><img src="assets/aed-studio.svg" width="49%" alt="AED·Studio: algoritmos e estruturas de dados com trilhas, simuladores e exercícios. Java, Spring Boot, PostgreSQL."></a>
+<a href="https://github.com/adrianolcn/IntegraLab"><img src="assets/integralab.svg" width="49%" alt="IntegraLab: APIs HTTP na prática. Java, Spring Boot, React."></a>
+<a href="https://github.com/adrianolcn/aura"><img src="assets/aura.svg" width="49%" alt="AURA: clientes, agenda e contratos para maquiadoras e penteadistas. TypeScript, Next.js, Supabase."></a>
+<a href="https://github.com/adrianolcn/clara"><img src="assets/clara.svg" width="49%" alt="CLARA: contas públicas em linguagem cidadã, com dados simulados. PHP, Laravel, React."></a>
+<a href="https://github.com/adrianolcn/sortvis"><img src="assets/sortvis.svg" width="49%" alt="SORT//VIS: treze algoritmos de ordenação animados. JavaScript, Canvas, Playwright."></a>
+<a href="https://github.com/adrianolcn/chromatic"><img src="assets/chromatic.svg" width="49%" alt="CHROMATIC: paletas de cores com análise de contraste. HTML, CSS, JavaScript."></a>
+</p>
